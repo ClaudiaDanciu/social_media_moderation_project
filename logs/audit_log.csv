@@ -1,0 +1,113 @@
+timestamp,action,details
+2026-05-09T21:46:49,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T21:46:49,load_csvs,Loaded source CSV files
+2026-05-09T21:46:53,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T21:46:53,clean_prepare,"Cleaned, merged and prepared moderation dataset"
+2026-05-09T21:46:57,save_json_backup,Saved translated nested JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:46:57,save_backup,Saved JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:47:16,run_analysis,Generated all outputs and saved to outputs/
+2026-05-09T21:47:20,run_analysis,Generated all outputs and saved to outputs/
+2026-05-09T21:47:46,export_results,Exported analysis tables
+2026-05-09T21:48:27,report_patterns,Aggregated reports by topic and moderation level
+2026-05-09T21:48:29,posting_pivot,Generated posting activity pivot by hour and topic
+2026-05-09T21:48:31,categorical_analysis,"Analysed category, moderation level and interaction type"
+2026-05-09T21:48:32,avg_reports_per_topic,Calculated average reports per topic
+2026-05-09T21:48:36,run_analysis,Generated all outputs and saved to outputs/
+2026-05-09T21:48:39,plot_correlation,Displayed moderation/report correlation visualisation
+2026-05-09T21:48:41,plot_heatmap,Displayed posting activity heatmap
+2026-05-09T21:48:43,plot_metric_distribution,Displayed distribution for report_count
+2026-05-09T21:48:47,export_results,Exported analysis tables
+2026-05-09T21:50:33,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T21:50:33,load_csvs,Loaded source CSV files
+2026-05-09T21:50:34,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T21:50:34,clean_prepare,"Cleaned, merged and prepared moderation dataset"
+2026-05-09T21:50:36,save_json_backup,Saved translated nested JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:50:36,save_backup,Saved JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:50:42,run_analysis,Generated all outputs and saved to outputs/
+2026-05-09T21:52:33,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T21:52:33,load_csvs,Loaded source CSV files
+2026-05-09T21:52:34,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T21:52:34,clean_prepare,"Cleaned, merged and prepared moderation dataset"
+2026-05-09T21:52:37,save_json_backup,Saved translated nested JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:52:37,save_backup,Saved JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:52:40,run_analysis,Generated all outputs and saved to outputs/
+2026-05-09T21:52:51,plot_correlation,Displayed moderation/report correlation visualisation
+2026-05-09T21:52:55,plot_heatmap,Displayed posting activity heatmap
+2026-05-09T21:52:59,plot_metric_distribution,Displayed distribution for report_count
+2026-05-09T21:53:03,export_results,Exported analysis tables
+2026-05-09T21:53:08,categorical_analysis,"Analysed category, moderation level and interaction type"
+2026-05-09T21:53:10,posting_pivot,Generated posting activity pivot by hour and topic
+2026-05-09T21:53:11,report_patterns,Aggregated reports by topic and moderation level
+2026-05-09T21:53:13,basic_statistics,"Calculated mean, median and mode for report_count"
+2026-05-09T21:53:14,avg_reports_per_topic,Calculated average reports per topic
+2026-05-09T21:55:27,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T21:55:27,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T21:56:07,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T21:56:07,load_csvs,Loaded source CSV files
+2026-05-09T21:56:08,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T21:56:08,clean_prepare,"Cleaned, merged and prepared moderation dataset"
+2026-05-09T21:56:09,save_json_backup,Saved translated nested JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:56:09,save_backup,Saved JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:56:11,restore_from_json_backup,Restored data from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-09T21:56:11,restore_backup,Restored JSON backup
+2026-05-09T21:56:16,basic_statistics,"Calculated mean, median and mode for report_count"
+2026-05-09T21:56:18,report_patterns,Aggregated reports by topic and moderation level
+2026-05-09T21:56:18,posting_pivot,Generated posting activity pivot by hour and topic
+2026-05-09T21:56:19,categorical_analysis,"Analysed category, moderation level and interaction type"
+2026-05-09T21:56:20,avg_reports_per_topic,Calculated average reports per topic
+2026-05-09T21:56:21,run_analysis,Generated all outputs and saved to outputs/
+2026-05-09T21:56:23,plot_correlation,Displayed moderation/report correlation visualisation
+2026-05-09T21:56:26,plot_heatmap,Displayed posting activity heatmap
+2026-05-09T21:56:28,plot_metric_distribution,Displayed distribution for report_count
+2026-05-09T21:56:32,export_results,Exported analysis tables
+2026-05-09T22:02:10,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T22:02:10,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T22:02:20,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T22:02:20,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T22:37:40,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T22:37:40,load_csvs,Loaded source CSV files
+2026-05-09T22:37:43,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T22:37:43,clean_prepare,"Cleaned, merged and prepared moderation dataset"
+2026-05-09T22:37:47,run_analysis,Executed concurrent analysis and exported tables/figures
+2026-05-09T22:37:51,export_results,Exported analysis tables
+2026-05-09T22:37:57,plot_heatmap,Displayed posting activity heatmap
+2026-05-09T22:38:00,export_results,Exported analysis tables
+2026-05-09T22:38:01,plot_metric_distribution,Displayed distribution for report_count
+2026-05-09T22:38:03,export_results,Exported analysis tables
+2026-05-09T22:38:04,plot_correlation,Displayed moderation/report correlation visualisation
+2026-05-09T22:38:05,export_results,Exported analysis tables
+2026-05-09T22:38:07,avg_reports_per_topic,Calculated average reports per topic
+2026-05-09T22:38:09,categorical_analysis,"Analysed category, moderation level and interaction type"
+2026-05-09T22:38:09,posting_pivot,Generated posting activity pivot by hour and topic
+2026-05-09T22:38:10,report_patterns,Aggregated reports by topic and moderation level
+2026-05-09T22:38:11,basic_statistics,"Calculated mean, median and mode for report_count"
+2026-05-09T22:43:45,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-09T22:43:45,load_csvs,Loaded source CSV files
+2026-05-09T22:43:46,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-09T22:43:46,clean_prepare,"Cleaned, merged and prepared moderation dataset"
+2026-05-09T22:43:48,export_results,Exported analysis tables
+2026-05-09T22:43:50,run_analysis,Executed concurrent analysis and exported tables/figures
+2026-05-09T22:44:06,run_analysis,Executed concurrent analysis and exported tables/figures
+2026-05-09T22:44:07,run_analysis,Executed concurrent analysis and exported tables/figures
+2026-05-09T22:44:09,basic_statistics,"Calculated mean, median and mode for comment_count"
+2026-05-09T22:44:10,report_patterns,Aggregated reports by topic and moderation level
+2026-05-09T22:44:11,posting_pivot,Generated posting activity pivot by hour and topic
+2026-05-09T22:44:12,categorical_analysis,"Analysed category, moderation level and interaction type"
+2026-05-09T22:44:13,avg_reports_per_topic,Calculated average reports per topic
+2026-05-09T22:44:14,run_analysis,Executed concurrent analysis and exported tables/figures
+2026-05-09T22:44:14,plot_correlation,Displayed moderation/report correlation visualisation
+2026-05-09T22:44:16,export_results,Exported analysis tables
+2026-05-10T13:35:04,load_csvs,"Loaded USERS.csv, POSTS.csv, INTERACTIONS.csv, TOPICS.csv from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/raw"
+2026-05-10T13:35:04,load_csvs,Loaded source CSV files
+2026-05-10T13:35:05,clean_and_prepare,"Renamed text_preview, parsed dates, filled missing values, encoded moderation level, excluded bot data for human analysis."
+2026-05-10T13:35:05,clean_prepare,"Cleaned, merged and prepared moderation dataset"
+2026-05-10T13:35:06,save_json_backup,Saved translated nested JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-10T13:35:06,save_backup,Saved JSON backup to /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-10T13:35:06,restore_from_json_backup,Restored data from /Users/claudiadanciu/Downloads/social_media_moderation_project/data/processed/social_media_backup.json
+2026-05-10T13:35:06,restore_backup,Restored JSON backup
+2026-05-10T13:35:07,basic_statistics,"Calculated mean, median and mode for report_count"
+2026-05-10T13:35:09,export_results,Exported analysis tables
+2026-05-10T13:35:13,plot_metric_distribution,Displayed distribution for report_count
+2026-05-10T13:35:13,plot_heatmap,Displayed posting activity heatmap
+2026-05-10T13:35:14,plot_correlation,Displayed moderation/report correlation visualisation
+2026-05-10T13:35:16,categorical_analysis,"Analysed category, moderation level and interaction type"

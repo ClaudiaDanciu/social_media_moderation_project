@@ -1,0 +1,123 @@
+
+======================================================================
+categorical_analysis.csv
+======================================================================
+Shape: 6 rows, 20 columns
+
+      high high.1  high.2 high.3 high.4      low low.1   low.2 low.3  low.4   medium medium.1 medium.2 medium.3 medium.4  unknown unknown.1 unknown.2 unknown.3 unknown.4
+0  comment   like  report   save  share  comment  like  report  save  share  comment     like   report     save    share  comment      like    report      save     share
+1        0      0       0      0      0      200   242     218   199    228      467      497      464      484      499        0         0         0         0         0
+2        0      0       0      0      0      426   456     444   469    466        0        0        0        0        0        0         0         0         0         0
+3      259    245     254    231    231        0     0       0     0      0      245      220      212      230      224        0         0         0         0         0
+4      226    218     194    237    202        0     0       0     0      0        0        0        0        0        0        0         0         0         0         0
+5        0      0       0      0      0        0     0       0     0      0        0        0        0        0        0       17        25        18        23        21
+
+
+======================================================================
+categorical_analysis_table.csv
+======================================================================
+Shape: 6 rows, 20 columns
+
+      high high.1  high.2 high.3 high.4      low low.1   low.2 low.3  low.4   medium medium.1 medium.2 medium.3 medium.4  unknown unknown.1 unknown.2 unknown.3 unknown.4
+0  comment   like  report   save  share  comment  like  report  save  share  comment     like   report     save    share  comment      like    report      save     share
+1        0      0       0      0      0      200   242     218   199    228      471      500      467      487      505        0         0         0         0         0
+2        0      0       0      0      0      428   457     446   472    469        0        0        0        0        0        0         0         0         0         0
+3      263    247     255    234    232        0     0       0     0      0      245      221      212      231      225        0         0         0         0         0
+4      226    219     194    238    202        0     0       0     0      0        0        0        0        0        0        0         0         0         0         0
+5        0      0       0      0      0        0     0       0     0      0        0        0        0        0        0       29        38        29        32        34
+
+
+======================================================================
+engagement_statistics.csv
+======================================================================
+Shape: 1 rows, 5 columns
+
+          metric  count    mean  median  mode
+0  comment_count   2426  0.7675     1.0   0.0
+
+
+======================================================================
+post_metrics_export.csv
+======================================================================
+Shape: 2401 rows, 25 columns
+
+   post_id  comment_count  like_count  report_count  save_count  share_count  total_interactions  report_rate user_id            timestamp content_type                content_preview  has_media topic_id language  hour        date author_account_type  author_verified  author_followers_count   topic_name       category moderation_level                    description  moderation_score
+0   P00900            1.0         0.0           0.0         1.0          0.0                 2.0     0.000000   U0001  2023-01-31 15:17:00        video  Plastic pollution in ocean...       True     T005  unknown    15  2023-01-31            personal             True                    2961       sports  entertainment              low  Sports news, events, and a...               1.0
+1   P01097            0.0         1.0           1.0         1.0          0.0                 3.0     0.333333   U0001  2023-01-27 21:47:00        video  New programming language r...      False     T006       fr    21  2023-01-27            personal             True                    2961       health      education           medium  Health tips, medical news,...               2.0
+2   P01724            0.0         1.0           0.0         1.0          1.0                 3.0     0.000000   U0001  2023-06-05 14:24:00         text  DIY home improvement proje...      False     T003       es    14  2023-06-05            personal             True                    2961     politics           news             high  Political discussions, new...               3.0
+3   P02037            0.0         0.0           1.0         1.0          0.0                 2.0     0.500000   U0001  2023-07-24 20:11:00         text  Solar power adoption hits ...      False     T004       en    20  2023-07-24            personal             True                    2961  environment         social             high  Environmental issues, clim...               3.0
+4   P02265            2.0         0.0           1.0         0.0          2.0                 5.0     0.200000   U0001  2023-02-12 21:08:00        video  Urban green spaces improve...      False     T003       en    21  2023-02-12            personal             True                    2961     politics           news             high  Political discussions, new...               3.0
+5   P02380            0.0         1.0           4.0         1.0          0.0                 6.0     0.666667   U0002  2023-03-13 13:35:00        video  Community garden project s...      False     T008  unknown    13  2023-03-13            personal             True                     831    education      education              low  Educational content and le...               1.0
+6   P00372            1.0         2.0           0.0         0.0          0.0                 3.0     0.000000   U0003  2023-01-07 21:05:00         link  Community sports center op...       True     T002       en    21  2023-01-07            personal            False                    4005   technology      education           medium  Tech news, reviews, and di...               2.0
+7   P02306            0.0         0.0           2.0         2.0          0.0                 4.0     0.500000   U0003  2023-12-16 01:22:00         link  Urban green spaces improve...      False     T004       fr     1  2023-12-16            personal            False                    4005  environment         social             high  Environmental issues, clim...               3.0
+8   P01108            1.0         2.0           0.0         2.0          0.0                 5.0     0.000000   U0004  2023-03-23 18:13:00         link  Sports injury recovery upd...      False     T001       fr    18  2023-03-23            personal             True                   23064    lifestyle  entertainment              low  Posts about daily life, ho...               1.0
+9   P01470            0.0         0.0           0.0         3.0          0.0                 3.0     0.000000   U0004  2023-09-30 10:48:00         text  VR gaming is getting more ...      False     T008  unknown    10  2023-09-30            personal             True                   23064    education      education              low  Educational content and le...               1.0
+10  P01793            2.0         1.0           1.0         1.0          1.0                 6.0     0.166667   U0004  2023-05-03 21:19:00         link  Adaptive sports program ch...      False     T007       es    21  2023-05-03            personal             True                   23064     business           news           medium  Business news, finance, an...               2.0
+11  P01910            1.0         3.0           0.0         0.0          1.0                 5.0     0.000000   U0004  2023-03-18 00:20:00        video  Sports science innovations...       True     T007       de     0  2023-03-18            personal             True                   23064     business           news           medium  Business news, finance, an...               2.0
+12  P01969            0.0         0.0           1.0         1.0          1.0                 3.0     0.333333   U0004  2023-11-14 21:13:00        video  Solar power adoption hits ...       True     T007       en    21  2023-11-14            personal             True                   23064     business           news           medium  Business news, finance, an...               2.0
+13  P02462            0.0         0.0           2.0         0.0          2.0                 4.0     0.500000   U0004  2023-06-14 20:02:00        video  VR gaming is getting more ...       True     T006  unknown    20  2023-06-14            personal             True                   23064       health      education           medium  Health tips, medical news,...               2.0
+14  P00681            1.0         0.0           2.0         0.0          0.0                 3.0     0.666667   U0005  2023-10-13 07:12:00         text  New stadium construction b...      False     T002  unknown     7  2023-10-13            personal             True                     686   technology      education           medium  Tech news, reviews, and di...               2.0
+15  P01740            1.0         0.0           0.0         0.0          1.0                 2.0     0.000000   U0005  2023-05-11 17:42:00        video  Internet privacy is more i...      False     T003       en    17  2023-05-11            personal             True                     686     politics           news             high  Political discussions, new...               3.0
+16  P01864            1.0         0.0           0.0         3.0          1.0                 5.0     0.000000   U0005  2023-09-29 07:02:00        image  Renewable energy jobs grow...      False     T004       en     7  2023-09-29            personal             True                     686  environment         social             high  Environmental issues, clim...               3.0
+17  P00695            3.0         0.0           0.0         3.0          1.0                 7.0     0.000000   U0006  2023-08-02 01:02:00         text  Historic victory for under...      False     T008  unknown     1  2023-08-02            personal             True                     686    education      education              low  Educational content and le...               1.0
+18  P01511            1.0         1.0           0.0         1.0          3.0                 6.0     0.000000   U0006  2023-07-26 01:26:00         link  AI developments this week ...      False     T006       en     1  2023-07-26            personal             True                     686       health      education           medium  Health tips, medical news,...               2.0
+19  P02125            0.0         0.0           0.0         1.0          0.0                 1.0     0.000000   U0006  2023-06-20 06:42:00        image  Electric vehicle charging ...      False     T004       fr     6  2023-06-20            personal             True                     686  environment         social             high  Environmental issues, clim...               3.0
+
+
+======================================================================
+posting_activity_pivot.csv
+======================================================================
+Shape: 24 rows, 10 columns
+
+    hour  business  education  environment  health  lifestyle  politics  sports  technology  unknown
+0      0        17         17            7      12         12        18      10          12        3
+1      1        14          8           13      10          6        10      14          13        2
+2      2        15         16            9       7         13        12      16           7        2
+3      3        14         13           17      16         20        10      17          19        2
+4      4        18         12            7       8         17        12      10          20        0
+5      5        11         17            9      17         12        13      22          15        2
+6      6        13          8           12       8          7         9      18          14        2
+7      7        11         14           13      10          7        13      14          11        3
+8      8        15          8           10      17          9        13       5           9        0
+9      9        15         17           14      12         11        15      10          12        0
+10    10         8         11            9      10         10        11       9          10        0
+11    11        10          8            9       9         12        13      19           6        2
+12    12        13         10           13      16         13        11       4          14        1
+13    13        13         13            5      21         16        17      14           9        0
+14    14        19         13           16      10         16        16      11          13        1
+15    15         5         11           13      16          9        10      14          14        0
+16    16        13          9           11      17         15        18      11          15        0
+17    17         6         11           11      11         13        13      12          15        5
+18    18        10         10           10      19         10        16      18          12        0
+19    19        13         13           11       7          5        12      13           7        1
+
+
+======================================================================
+report_patterns.csv
+======================================================================
+Shape: 7 rows, 7 columns
+
+        category moderation_level  posts  total_interactions  reports  mean_report_rate  reports_per_post
+0           news             high    317              1220.0    254.0          0.203406          0.801262
+1         social             high    268              1077.0    194.0          0.169756          0.723881
+2      education              low    286              1087.0    218.0          0.187492          0.762238
+3  entertainment              low    596              2261.0    444.0          0.187076          0.744966
+4      education           medium    608              2411.0    464.0          0.190297          0.763158
+5           news           medium    294              1131.0    212.0          0.181116          0.721088
+6        unknown          unknown     32               104.0     18.0          0.176042          0.562500
+
+
+======================================================================
+report_patterns_by_topic.csv
+======================================================================
+Shape: 7 rows, 7 columns
+
+        category moderation_level  posts  total_interactions  reports  mean_report_rate  reports_per_post
+0           news             high    319              1231.0    255.0          0.202579          0.799373
+1         social             high    269              1079.0    194.0          0.169125          0.721190
+2      education              low    286              1087.0    218.0          0.187492          0.762238
+3  entertainment              low    600              2272.0    446.0          0.186801          0.743333
+4      education           medium    616              2430.0    467.0          0.189449          0.758117
+5           news           medium    295              1134.0    212.0          0.180502          0.718644
+6        unknown          unknown     41               162.0     29.0          0.164243          0.707317
+
